@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-05T10:32:11.291Z",
+  "totalDiscovered": 439120,
+  "shards": [],
+  "health": {
+    "status": "failing",
+    "lastSuccessfulRun": "2026-12-05T02:02:45.818Z",
+    "consecutiveFailures": 1,
+    "windowsPending": 3408,
+    "truncatedWindows24h": 0,
+    "rateLimitStatus": {
+      "limit": 30,
+      "remaining": 2,
+      "reset": 1796466731,
+      "used": 28
+    },
+    "lastRunDurationSeconds": 60,
+    "message": "No successful run in 509 minutes"
+  },
+  "retentionSettings": {
+    "retentionDays": 14,
+    "maxReposPerShard": 5000
+  }
+}
