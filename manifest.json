@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "lastUpdated": "2026-12-12T04:14:21.430Z",
+  "totalDiscovered": 499029,
+  "shards": [],
+  "health": {
+    "status": "degraded",
+    "lastSuccessfulRun": "2026-12-12T04:14:21.441Z",
+    "consecutiveFailures": 0,
+    "windowsPending": 4088,
+    "truncatedWindows24h": 0,
+    "rateLimitStatus": {
+      "limit": 30,
+      "remaining": 14,
+      "reset": 1797048862,
+      "used": 16
+    },
+    "lastRunDurationSeconds": 181,
+    "message": "4088 pending windows queued for next cycle"
+  },
+  "retentionSettings": {
+    "retentionDays": 14,
+    "maxReposPerShard": 5000
+  }
+}
